@@ -1,0 +1,15 @@
+{
+"name": "a11y-quick-checker",
+"version": "1.0.0",
+"scripts": {
+"a11y-check": "ts-node src/runScan.ts"
+},
+"dependencies": {
+"@axe-core/playwright": "^4.9.0",
+"@playwright/test": "^1.43.0"
+},
+"devDependencies": {
+"ts-node": "^10.9.2",
+"typescript": "^5.4.0"
+}
+}

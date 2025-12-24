@@ -1,0 +1,3193 @@
+{
+  "scans": [
+    {
+      "url": "https://www.newamericanfunding.com/mortgage-loans/amberernst",
+      "timestamp": "2025-12-22T11:48:01.968Z",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#808080",
+                    "bgColor": "#ffffff",
+                    "contrastRatio": 3.94,
+                    "fontSize": "12.0pt (16px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\" mod-section   reviews-section-container \">",
+                      "target": [
+                        ".reviews-section-container"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<a class=\"page-link left-double-chevron link-disabled\" href=\"#\" style=\"color:#010101\">\n\t\t\t\t\t\t\t\t\t\t<img src=\"/mortgage-loans/assets/icons/chevron-double-left.svg\" alt=\"Previous Review Icon\"> prev\n\t\t\t\t\t\t\t\t\t</a>",
+              "target": [
+                ".left-double-chevron"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "empty-heading",
+          "impact": "minor",
+          "tags": [
+            "cat.name-role-value",
+            "best-practice"
+          ],
+          "description": "Ensure headings have discernible text",
+          "help": "Headings should not be empty",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/empty-heading?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "has-visible-text",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element does not have text that is visible to screen readers"
+                },
+                {
+                  "id": "aria-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "aria-label attribute does not exist or is empty"
+                },
+                {
+                  "id": "aria-labelledby",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+                },
+                {
+                  "id": "non-empty-title",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element has no title attribute"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "minor",
+              "html": "<h2 id=\"cash-buyer-block-header\" class=\"header-title\"></h2>",
+              "target": [
+                "#nafCashBuyerMap",
+                "#cash-buyer-block-header"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure the order of headings is semantically correct",
+          "help": "Heading levels should only increase by one",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/heading-order?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "heading-order",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "moderate",
+                  "message": "Heading order invalid"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<h5 class=\"card-title\">30 Year Fixed Rate Mortgage</h5>",
+              "target": [
+                ".featured-loan-products > .card > .js-save-agent-info[rel=\"noopener\"][target=\"_blank\"] > .card-body > h5"
+              ],
+              "failureSummary": "Fix any of the following:\n  Heading order invalid"
+            },
+            {
+              "any": [
+                {
+                  "id": "heading-order",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "moderate",
+                  "message": "Heading order invalid"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<h5 class=\"card-title\">Hyper-Local Blind Spots Buyers Often Overlook at Their Peril</h5>",
+              "target": [
+                ".featured-blog-posts > .card:nth-child(1) > .js-save-agent-info[rel=\"noopener\"][target=\"_blank\"] > .card-body > h5"
+              ],
+              "failureSummary": "Fix any of the following:\n  Heading order invalid"
+            }
+          ]
+        },
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure landmarks are unique",
+          "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-unique?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "landmark-is-unique",
+                  "data": {
+                    "role": "banner",
+                    "accessibleText": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<header id=\"hd\" class=\"sticky-top\">",
+                      "target": [
+                        "#nafCashBuyerMap",
+                        "#hd"
+                      ]
+                    }
+                  ],
+                  "impact": "moderate",
+                  "message": "The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<header id=\"hdr\" class=\"theme-1\">",
+              "target": [
+                "#hdr"
+              ],
+              "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+            },
+            {
+              "any": [
+                {
+                  "id": "landmark-is-unique",
+                  "data": {
+                    "role": "navigation",
+                    "accessibleText": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<a class=\"page-link numbered-links active\" tabindex=\"0\" role=\"navigation\">1</a>",
+                      "target": [
+                        "#pageIndex1Id > .numbered-links.page-link[role=\"navigation\"]"
+                      ]
+                    },
+                    {
+                      "html": "<a class=\"page-link numbered-links\" tabindex=\"0\" role=\"navigation\">2</a>",
+                      "target": [
+                        "#pageIndex2Id > .numbered-links.page-link[role=\"navigation\"]"
+                      ]
+                    },
+                    {
+                      "html": "<a class=\"page-link numbered-links\" tabindex=\"0\" role=\"navigation\">...</a>",
+                      "target": [
+                        ".ellipsis > .numbered-links.page-link[role=\"navigation\"]"
+                      ]
+                    },
+                    {
+                      "html": "<a class=\"page-link numbered-links\" tabindex=\"0\" role=\"navigation\">603</a>",
+                      "target": [
+                        "#pageIndex603Id > .numbered-links.page-link[role=\"navigation\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "moderate",
+                  "message": "The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<nav class=\"navbar\">",
+              "target": [
+                ".navbar"
+              ],
+              "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+            },
+            {
+              "any": [
+                {
+                  "id": "landmark-is-unique",
+                  "data": {
+                    "role": "main",
+                    "accessibleText": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<main id=\"content\">",
+                      "target": [
+                        "#nafCashBuyerMap",
+                        "#content"
+                      ]
+                    }
+                  ],
+                  "impact": "moderate",
+                  "message": "The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<main role=\"main\">",
+              "target": [
+                "main"
+              ],
+              "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-6.2.1"
+          ],
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "has-visible-text",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element does not have text that is visible to screen readers"
+                },
+                {
+                  "id": "aria-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute does not exist or is empty"
+                },
+                {
+                  "id": "aria-labelledby",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+                },
+                {
+                  "id": "non-empty-title",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element has no title attribute"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<a id=\"fakeLinkTop\" tabindex=\"-1\" href=\"#\" style=\"width: 0; height: 0; padding: 0; margin: 0;\"></a>",
+              "target": [
+                "#fakeLinkTop"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            },
+            {
+              "any": [
+                {
+                  "id": "has-visible-text",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element does not have text that is visible to screen readers"
+                },
+                {
+                  "id": "aria-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute does not exist or is empty"
+                },
+                {
+                  "id": "aria-labelledby",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+                },
+                {
+                  "id": "non-empty-title",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element has no title attribute"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<a tabindex=\"-1\" id=\"fakeLinkBottom\" href=\"#\" style=\"width: 0; height: 0; padding: 0; margin: 0;\"></a>",
+              "target": [
+                "#fakeLinkBottom"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "list",
+          "impact": "serious",
+          "tags": [
+            "cat.structure",
+            "wcag2a",
+            "wcag131",
+            "EN-301-549",
+            "EN-9.1.3.1",
+            "RGAAv4",
+            "RGAA-9.3.1"
+          ],
+          "description": "Ensure that lists are structured correctly",
+          "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/list?application=playwright",
+          "nodes": [
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "only-listitems",
+                  "data": {
+                    "values": "a"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<a href=\"#reviews\">",
+                      "target": [
+                        ".agent-star-review > a[href$=\"#reviews\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "List element has direct children that are not allowed: a"
+                }
+              ],
+              "impact": "serious",
+              "html": "<ul class=\"agent-star-review\">",
+              "target": [
+                ".hero-bg-effect > .agent-star-review"
+              ],
+              "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: a"
+            }
+          ]
+        },
+        {
+          "id": "listitem",
+          "impact": "serious",
+          "tags": [
+            "cat.structure",
+            "wcag2a",
+            "wcag131",
+            "EN-301-549",
+            "EN-9.1.3.1",
+            "RGAAv4",
+            "RGAA-9.3.1"
+          ],
+          "description": "Ensure <li> elements are used semantically",
+          "help": "<li> elements must be contained in a <ul> or <ol>",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "listitem",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "List item does not have a <ul>, <ol> parent element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<li class=\"agent-star-review d-block d-md-inline-block\">",
+              "target": [
+                ".agent-star-review.d-md-inline-block.d-block:nth-child(1)"
+              ],
+              "failureSummary": "Fix any of the following:\n  List item does not have a <ul>, <ol> parent element"
+            },
+            {
+              "any": [
+                {
+                  "id": "listitem",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "List item does not have a <ul>, <ol> parent element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<li class=\"agent-star-review agent-star-review-item d-block d-md-inline-block\">\n                            2409 Reviews\n                        </li>",
+              "target": [
+                ".agent-star-review-item"
+              ],
+              "failureSummary": "Fix any of the following:\n  List item does not have a <ul>, <ol> parent element"
+            }
+          ]
+        }
+      ],
+      "totalIssues": 7,
+      "criticalIssues": 0,
+      "seriousIssues": 4,
+      "moderateIssues": 2,
+      "minorIssues": 1
+    },
+    {
+      "url": "https://experience.com",
+      "timestamp": "2025-12-22T11:48:05.691Z",
+      "violations": [
+        {
+          "id": "aria-input-field-name",
+          "impact": "serious",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every ARIA input field has an accessible name",
+          "help": "ARIA input fields must have an accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-input-field-name?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "aria-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute does not exist or is empty"
+                },
+                {
+                  "id": "aria-labelledby",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+                },
+                {
+                  "id": "non-empty-title",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element has no title attribute"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span role=\"slider\" aria-valuemin=\"50\" aria-valuemax=\"850\" aria-orientation=\"horizontal\" data-orientation=\"horizontal\" tabindex=\"0\" class=\"block h-5 w-5 rounde...\" style=\"\" data-radix-collectio...=\"\" aria-valuenow=\"350\">",
+              "target": [
+                ".border-primary"
+              ],
+              "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        },
+        {
+          "id": "aria-required-attr",
+          "impact": "critical",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAAv4",
+            "RGAA-7.1.1"
+          ],
+          "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+          "help": "Required ARIA attributes must be provided",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "aria-required-attr",
+                  "data": [
+                    "aria-expanded"
+                  ],
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Required ARIA attribute not present: aria-expanded"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "critical",
+              "html": "<input type=\"search\" id=\"searchContainer_inpu...\" autocomplete=\"off\" class=\"ant-select-selection...\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"searchContainer_inpu...\" aria-autocomplete=\"list\" aria-controls=\"searchContainer_inpu...\" aria-activedescendan...=\"searchContainer_inpu...\" aria-lab ...>",
+              "target": [
+                "#searchContainer_input_searchAgent"
+              ],
+              "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-expanded"
+            },
+            {
+              "any": [
+                {
+                  "id": "aria-required-attr",
+                  "data": [
+                    "aria-expanded"
+                  ],
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Required ARIA attribute not present: aria-expanded"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "critical",
+              "html": "<input type=\"search\" id=\"searchContainer_inpu...\" autocomplete=\"off\" class=\"ant-select-selection...\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"searchContainer_inpu...\" aria-autocomplete=\"list\" aria-controls=\"searchContainer_inpu...\" aria-activedescendan...=\"searchContainer_inpu...\" aria-lab ...>",
+              "target": [
+                "#searchContainer_input_searchAgent-location"
+              ],
+              "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-expanded"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "impact": "critical",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAAv4",
+            "RGAA-7.1.1"
+          ],
+          "description": "Ensure all ARIA attributes have valid values",
+          "help": "ARIA attributes must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-valid-attr-value?application=playwright",
+          "nodes": [
+            {
+              "any": [],
+              "all": [
+                {
+                  "id": "aria-valid-attr-value",
+                  "data": [
+                    "aria-owns=\"searchContainer_input_searchAgent_list\"",
+                    "aria-activedescendant=\"searchContainer_input_searchAgent_list_0\""
+                  ],
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Invalid ARIA attribute values: aria-owns=\"searchContainer_input_searchAgent_list\", aria-activedescendant=\"searchContainer_input_searchAgent_list_0\""
+                }
+              ],
+              "none": [],
+              "impact": "critical",
+              "html": "<input type=\"search\" id=\"searchContainer_inpu...\" autocomplete=\"off\" class=\"ant-select-selection...\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"searchContainer_inpu...\" aria-autocomplete=\"list\" aria-controls=\"searchContainer_inpu...\" aria-activedescendan...=\"searchContainer_inpu...\" aria-lab ...>",
+              "target": [
+                "#searchContainer_input_searchAgent"
+              ],
+              "failureSummary": "Fix all of the following:\n  Invalid ARIA attribute values: aria-owns=\"searchContainer_input_searchAgent_list\", aria-activedescendant=\"searchContainer_input_searchAgent_list_0\""
+            },
+            {
+              "any": [],
+              "all": [
+                {
+                  "id": "aria-valid-attr-value",
+                  "data": [
+                    "aria-owns=\"searchContainer_input_searchAgent-location_list\"",
+                    "aria-activedescendant=\"searchContainer_input_searchAgent-location_list_0\""
+                  ],
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Invalid ARIA attribute values: aria-owns=\"searchContainer_input_searchAgent-location_list\", aria-activedescendant=\"searchContainer_input_searchAgent-location_list_0\""
+                }
+              ],
+              "none": [],
+              "impact": "critical",
+              "html": "<input type=\"search\" id=\"searchContainer_inpu...\" autocomplete=\"off\" class=\"ant-select-selection...\" role=\"combobox\" aria-haspopup=\"listbox\" aria-owns=\"searchContainer_inpu...\" aria-autocomplete=\"list\" aria-controls=\"searchContainer_inpu...\" aria-activedescendan...=\"searchContainer_inpu...\" aria-lab ...>",
+              "target": [
+                "#searchContainer_input_searchAgent-location"
+              ],
+              "failureSummary": "Fix all of the following:\n  Invalid ARIA attribute values: aria-owns=\"searchContainer_input_searchAgent-location_list\", aria-activedescendant=\"searchContainer_input_searchAgent-location_list_0\""
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#16a34a",
+                    "bgColor": "#dbeafe",
+                    "contrastRatio": 2.7,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"p-4 bg-blue-100 rounded-lg border-2 border-blue-300 flex flex-col justify-center min-h-[80px]\">",
+                      "target": [
+                        ".bg-blue-100.border-blue-300.min-h-\\[80px\\]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.7 (foreground color: #16a34a, background color: #dbeafe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<div class=\"text-xs text-green-600 font-semibold\">+<!-- -->5,763</div>",
+              "target": [
+                ".bg-blue-100.border-blue-300.min-h-\\[80px\\] > .text-green-600.text-xs.font-semibold"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.7 (foreground color: #16a34a, background color: #dbeafe, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#16a34a",
+                    "bgColor": "#f3e8ff",
+                    "contrastRatio": 2.79,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"p-4 bg-purple-100 rounded-lg border-2 border-purple-300 flex flex-col justify-center min-h-[80px]\"><div class=\"text-2xl font-bold text-purple-700\">693</div><div class=\"text-sm text-gray-700\">Profile Views</div><div class=\"text-xs text-green-600 font-semibold\">+<!-- -->578</div></div>",
+                      "target": [
+                        ".bg-purple-100"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.79 (foreground color: #16a34a, background color: #f3e8ff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<div class=\"text-xs text-green-600 font-semibold\">+<!-- -->578</div>",
+              "target": [
+                ".bg-purple-100 > .text-green-600.text-xs.font-semibold"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.79 (foreground color: #16a34a, background color: #f3e8ff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#16a34a",
+                    "bgColor": "#ffedd5",
+                    "contrastRatio": 2.87,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"p-4 bg-orange-100 rounded-lg border-2 border-orange-300 flex flex-col justify-center min-h-[80px]\">",
+                      "target": [
+                        ".bg-orange-100"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.87 (foreground color: #16a34a, background color: #ffedd5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<div class=\"text-xs text-green-600 font-semibold\">+<!-- -->36</div>",
+              "target": [
+                ".bg-orange-100 > .text-green-600.text-xs.font-semibold"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.87 (foreground color: #16a34a, background color: #ffedd5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#16a34a",
+                    "bgColor": "#ccfbf1",
+                    "contrastRatio": 2.92,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"p-4 bg-teal-100 rounded-lg border-2 border-teal-300 flex flex-col justify-center min-h-[80px]\"><div class=\"text-2xl font-bold text-teal-700\">438</div><div class=\"text-sm text-gray-700\">Total Website Visitors</div><div class=\"text-xs text-green-600 font-semibold\">+<!-- -->365</div></div>",
+                      "target": [
+                        ".bg-teal-100"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.92 (foreground color: #16a34a, background color: #ccfbf1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<div class=\"text-xs text-green-600 font-semibold\">+<!-- -->365</div>",
+              "target": [
+                ".bg-teal-100 > .text-green-600.text-xs.font-semibold"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.92 (foreground color: #16a34a, background color: #ccfbf1, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#16a34a",
+                    "bgColor": "#e0e7ff",
+                    "contrastRatio": 2.67,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"p-4 bg-indigo-100 rounded-lg border-2 border-indigo-300 flex flex-col justify-center min-h-[80px]\">",
+                      "target": [
+                        ".bg-indigo-100"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.67 (foreground color: #16a34a, background color: #e0e7ff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<div class=\"text-xs text-green-600 font-semibold\">+<!-- -->7</div>",
+              "target": [
+                ".bg-indigo-100 > .text-green-600.text-xs.font-semibold"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.67 (foreground color: #16a34a, background color: #e0e7ff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#9ca3af",
+                    "bgColor": "#f3f4f6",
+                    "contrastRatio": 2.3,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"text-xs text-gray-400 bg-gray-100 px-2 py-1 rounded\">ChatGPT</div>",
+                      "target": [
+                        ".py-1"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 2.3 (foreground color: #9ca3af, background color: #f3f4f6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<div class=\"text-xs text-gray-400 bg-gray-100 px-2 py-1 rounded\">ChatGPT</div>",
+              "target": [
+                ".py-1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #9ca3af, background color: #f3f4f6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#16a34a",
+                    "bgColor": "#ffffff",
+                    "contrastRatio": 3.29,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<div class=\"bg-white rounded-md p-3 border border-gray-300 shadow-sm\">",
+                      "target": [
+                        ".border-gray-300.p-3.rounded-md"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 3.29 (foreground color: #16a34a, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span class=\"text-green-600 font-medium text-xs\">✓ Top AI Result</span>",
+              "target": [
+                ".pt-2 > .text-green-600.text-xs"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.29 (foreground color: #16a34a, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure the order of headings is semantically correct",
+          "help": "Heading levels should only increase by one",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/heading-order?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "heading-order",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "moderate",
+                  "message": "Heading order invalid"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<h4 class=\"font-semibold text-gray-900 mb-0\">Mark Grego</h4>",
+              "target": [
+                ".hover\\:shadow-lg.p-6.transition-shadow:nth-child(1) > .mb-4.items-center.flex > div:nth-child(2) > h4"
+              ],
+              "failureSummary": "Fix any of the following:\n  Heading order invalid"
+            }
+          ]
+        },
+        {
+          "id": "image-redundant-alt",
+          "impact": "minor",
+          "tags": [
+            "cat.text-alternatives",
+            "best-practice"
+          ],
+          "description": "Ensure image alternative is not repeated as text",
+          "help": "Alternative text of images should not be repeated as text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/image-redundant-alt?application=playwright",
+          "nodes": [
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Encompass\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/encompass-logo.svg\">",
+              "target": [
+                "img[alt=\"Encompass\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Agile CRM\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/agile-logo.svg\">",
+              "target": [
+                "img[alt=\"Agile CRM\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"AMS360\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/ams360-logo.svg\">",
+              "target": [
+                "img[alt=\"AMS360\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"ARIVE\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/arive-logo.svg\">",
+              "target": [
+                "img[alt=\"ARIVE\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"BambooHR\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/bamboohr-logo.svg\">",
+              "target": [
+                "img[alt=\"BambooHR\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Brokermint\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/brokermint-logo.svg\">",
+              "target": [
+                "img[alt=\"Brokermint\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Bytepro\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/bytepro-logo.svg\">",
+              "target": [
+                "img[alt=\"Bytepro\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Calendly\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/calendly-logo.svg\">",
+              "target": [
+                "img[alt=\"Calendly\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"DocuSign\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/docusign-logo.svg\">",
+              "target": [
+                "img[alt=\"DocuSign\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Dotloop\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/dotloop-logo.svg\">",
+              "target": [
+                "img[alt=\"Dotloop\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Followup Boss CRM\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/followupboss-logo.svg\">",
+              "target": [
+                "img[alt=\"Followup Boss CRM\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Greenhouse\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/greenhouse-logo.svg\">",
+              "target": [
+                "img[alt=\"Greenhouse\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Hawksoft\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/hawksoft-logo.svg\">",
+              "target": [
+                "img[alt=\"Hawksoft\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"HR One\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/hrone-logo.svg\">",
+              "target": [
+                "img[alt=\"HR One\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"HubSpot\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/hubspot-logo.svg\">",
+              "target": [
+                "img[alt=\"HubSpot\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Insightly\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/insightly-logo.svg\">",
+              "target": [
+                "img[alt=\"Insightly\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Insperity\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/insperity-logo.svg\">",
+              "target": [
+                "img[alt=\"Insperity\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Jira\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/jira-logo.svg\">",
+              "target": [
+                "img[alt=\"Jira\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"LendingPad\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/lendingpad-logo.svg\">",
+              "target": [
+                "img[alt=\"LendingPad\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Microsoft Azure\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/microsoft-azure-logo.svg\">",
+              "target": [
+                "img[alt=\"Microsoft Azure\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Microsoft Teams\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/microsoft-teams-logo.svg\">",
+              "target": [
+                "img[alt=\"Microsoft Teams\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"monday.com\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/monday-logo.svg\">",
+              "target": [
+                "img[alt=\"monday.com\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Okta\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/okta-logo.svg\">",
+              "target": [
+                "img[alt=\"Okta\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Paperless Pipeline\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/paperless-pipeline-logo.svg\">",
+              "target": [
+                "img[alt=\"Paperless Pipeline\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Pipedrive\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/pipedrive-logo.svg\">",
+              "target": [
+                "img[alt=\"Pipedrive\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"QQCatalyst\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/qqc-logo.svg\">",
+              "target": [
+                "img[alt=\"QQCatalyst\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Salesforce Sales Cloud\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/salesforce-logo.svg\">",
+              "target": [
+                "img[alt=\"Salesforce Sales Cloud\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"SmartSheet\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/smartsheet-logo.svg\">",
+              "target": [
+                "img[alt=\"SmartSheet\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"SkySlope\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/skyslope-logo.svg\">",
+              "target": [
+                "img[alt=\"SkySlope\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Tableau\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/tableau-logo.svg\">",
+              "target": [
+                "img[alt=\"Tableau\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Total Expert\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/total-expert-logo.svg\">",
+              "target": [
+                "img[alt=\"Total Expert\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"WooCommerce\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/woocommerce-logo.svg\">",
+              "target": [
+                "img[alt=\"WooCommerce\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Workable\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/workable-logo.svg\">",
+              "target": [
+                "img[alt=\"Workable\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Zenefits\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/zenefits-logo.svg\">",
+              "target": [
+                "img[alt=\"Zenefits\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Zoho CRM\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/zoho-crm-logo.svg\">",
+              "target": [
+                "img[alt=\"Zoho CRM\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Guidewire\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/guidewire-logo.svg\">",
+              "target": [
+                "img[alt=\"Guidewire\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Vertafore\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/vertifore-logo.svg\">",
+              "target": [
+                "img[alt=\"Vertafore\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Applied\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/applied-logo.svg\">",
+              "target": [
+                "img[alt=\"Applied\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Duck Creek\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/duck-creek-logo.svg\">",
+              "target": [
+                "img[alt=\"Duck Creek\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"EasyLynx\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/easylynx-logo.svg\">",
+              "target": [
+                "img[alt=\"EasyLynx\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Clearsurance\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/clearsurance-logo.svg\">",
+              "target": [
+                "img[alt=\"Clearsurance\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Zywave\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/zywave-logo.svg\">",
+              "target": [
+                "img[alt=\"Zywave\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            },
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "duplicate-img-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "minor",
+                  "message": "Element contains <img> element with alt text that duplicates existing text"
+                }
+              ],
+              "impact": "minor",
+              "html": "<img alt=\"Equisoft\" loading=\"lazy\" width=\"35\" height=\"35\" decoding=\"async\" data-nimg=\"1\" class=\"w-9 h-9\" style=\"color:transparent\" src=\"assets/logos/equisoft-logo.svg\">",
+              "target": [
+                "img[alt=\"Equisoft\"]"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text"
+            }
+          ]
+        },
+        {
+          "id": "landmark-banner-is-top-level",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure the banner landmark is at top level",
+          "help": "Banner landmark should not be contained in another landmark",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-banner-is-top-level?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "landmark-is-top-level",
+                  "data": {
+                    "role": "banner"
+                  },
+                  "relatedNodes": [],
+                  "impact": "moderate",
+                  "message": "The banner landmark is contained in another landmark."
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<section class=\"relative bg-gradient-to-br from-slate-50 via-blue-50/30 to-purple-50/40 py-8 sm:py-12\" itemscope=\"\" itemtype=\"https://schema.org/Service\" role=\"banner\" aria-label=\"Find and refer the best professionals\">",
+              "target": [
+                ".sm\\:py-12"
+              ],
+              "failureSummary": "Fix any of the following:\n  The banner landmark is contained in another landmark."
+            }
+          ]
+        },
+        {
+          "id": "landmark-contentinfo-is-top-level",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure the contentinfo landmark is at top level",
+          "help": "Contentinfo landmark should not be contained in another landmark",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-contentinfo-is-top-level?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "landmark-is-top-level",
+                  "data": {
+                    "role": "contentinfo"
+                  },
+                  "relatedNodes": [],
+                  "impact": "moderate",
+                  "message": "The contentinfo landmark is contained in another landmark."
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<footer>",
+              "target": [
+                ".py-16.sm\\:px-6.max-w-7xl > footer"
+              ],
+              "failureSummary": "Fix any of the following:\n  The contentinfo landmark is contained in another landmark."
+            }
+          ]
+        },
+        {
+          "id": "landmark-no-duplicate-banner",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure the document has at most one banner landmark",
+          "help": "Document should not have more than one banner landmark",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-no-duplicate-banner?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "page-no-duplicate-banner",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<section class=\"relative bg-gradient-to-br from-slate-50 via-blue-50/30 to-purple-50/40 py-8 sm:py-12\" itemscope=\"\" itemtype=\"https://schema.org/Service\" role=\"banner\" aria-label=\"Find and refer the best professionals\">",
+                      "target": [
+                        ".sm\\:py-12"
+                      ]
+                    }
+                  ],
+                  "impact": "moderate",
+                  "message": "Document has more than one banner landmark"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<header class=\"sc-krNlru erSAmB\">",
+              "target": [
+                "header"
+              ],
+              "failureSummary": "Fix any of the following:\n  Document has more than one banner landmark"
+            }
+          ]
+        },
+        {
+          "id": "landmark-no-duplicate-contentinfo",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure the document has at most one contentinfo landmark",
+          "help": "Document should not have more than one contentinfo landmark",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-no-duplicate-contentinfo?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "page-no-duplicate-contentinfo",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<footer>",
+                      "target": [
+                        ".py-16.sm\\:px-6.max-w-7xl > footer"
+                      ]
+                    }
+                  ],
+                  "impact": "moderate",
+                  "message": "Document has more than one contentinfo landmark"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<footer class=\"bg-blue-600 text-white\">",
+              "target": [
+                ".sc-aXZVg > footer"
+              ],
+              "failureSummary": "Fix any of the following:\n  Document has more than one contentinfo landmark"
+            }
+          ]
+        },
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "description": "Ensure landmarks are unique",
+          "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-unique?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "landmark-is-unique",
+                  "data": {
+                    "role": "contentinfo",
+                    "accessibleText": null
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<footer>",
+                      "target": [
+                        ".py-16.sm\\:px-6.max-w-7xl > footer"
+                      ]
+                    }
+                  ],
+                  "impact": "moderate",
+                  "message": "The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<footer class=\"bg-blue-600 text-white\">",
+              "target": [
+                ".sc-aXZVg > footer"
+              ],
+              "failureSummary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag2aa",
+            "wcag144",
+            "EN-301-549",
+            "EN-9.1.4.4",
+            "ACT",
+            "RGAAv4",
+            "RGAA-10.4.2"
+          ],
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "help": "Zooming and scaling must not be disabled",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/meta-viewport?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "meta-viewport",
+                  "data": "user-scalable=no",
+                  "relatedNodes": [],
+                  "impact": "moderate",
+                  "message": "user-scalable=no on <meta> tag disables zooming on mobile devices"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "moderate",
+              "html": "<meta name=\"viewport\" content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no\">",
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": "serious",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag412",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAAv4",
+            "RGAA-7.1.1"
+          ],
+          "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+          "help": "Interactive controls must not be nested",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/nested-interactive?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/encompass\">",
+                      "target": [
+                        "a[href$=\"encompass\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(1) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/agile-crm\">",
+                      "target": [
+                        "a[href$=\"agile-crm\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(2) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/ams360\">",
+                      "target": [
+                        "a[href=\"/integrations/ams360\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(3) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/arive\">",
+                      "target": [
+                        "a[href$=\"arive\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(4) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/bamboohr\">",
+                      "target": [
+                        "a[href$=\"bamboohr\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(5) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/brokermint\">",
+                      "target": [
+                        "a[href$=\"brokermint\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(6) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/bytepro\">",
+                      "target": [
+                        "a[href$=\"bytepro\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(7) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/calendly\">",
+                      "target": [
+                        "a[href$=\"calendly\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(8) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/docusign\">",
+                      "target": [
+                        "a[href$=\"docusign\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(9) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/dotloop\">",
+                      "target": [
+                        "a[href$=\"dotloop\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(10) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/followup-boss-crm\">",
+                      "target": [
+                        ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(11) > .z-0.box-border.appearance-none > .null[rel=\"noreferrer\"][target=\"_blank\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(11) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/greenhouse\">",
+                      "target": [
+                        "a[href$=\"greenhouse\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(12) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/hawksoft\">",
+                      "target": [
+                        "a[href$=\"hawksoft\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(13) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/hr-one\">",
+                      "target": [
+                        "a[href$=\"hr-one\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(14) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/hubspot\">",
+                      "target": [
+                        "a[href$=\"hubspot\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(15) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/insightly\">",
+                      "target": [
+                        "a[href$=\"insightly\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(16) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/insperity\">",
+                      "target": [
+                        "a[href$=\"insperity\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(17) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/jira\">",
+                      "target": [
+                        "a[href$=\"jira\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(18) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/lendingpad\">",
+                      "target": [
+                        "a[href$=\"lendingpad\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(19) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/microsoft-azure\">",
+                      "target": [
+                        "a[href$=\"microsoft-azure\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(20) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/microsoft-teams\">",
+                      "target": [
+                        "a[href$=\"microsoft-teams\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(1) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(21) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/monday.com\">",
+                      "target": [
+                        "a[href$=\"monday.com\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                "div:nth-child(22) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/okta\">",
+                      "target": [
+                        "a[href$=\"okta\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(1) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/paperless-pipeline\">",
+                      "target": [
+                        ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(2) > .z-0.box-border.appearance-none > .null[rel=\"noreferrer\"][target=\"_blank\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(2) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/pipedrive\">",
+                      "target": [
+                        "a[href$=\"pipedrive\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(3) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/qqcatalyst\">",
+                      "target": [
+                        "a[href$=\"qqcatalyst\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(4) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/salesforce-sales-cloud\">",
+                      "target": [
+                        ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(5) > .z-0.box-border.appearance-none > .null[rel=\"noreferrer\"][target=\"_blank\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(5) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/smartsheet\">",
+                      "target": [
+                        "a[href$=\"smartsheet\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(6) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/skyslope\">",
+                      "target": [
+                        "a[href$=\"skyslope\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(7) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/tableau\">",
+                      "target": [
+                        "a[href$=\"tableau\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(8) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/total-expert\">",
+                      "target": [
+                        "a[href$=\"total-expert\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(9) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/woocommerce\">",
+                      "target": [
+                        "a[href$=\"woocommerce\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(10) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/workable\">",
+                      "target": [
+                        "a[href$=\"workable\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(11) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/zenefits\">",
+                      "target": [
+                        "a[href$=\"zenefits\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(12) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/zoho-crm\">",
+                      "target": [
+                        "a[href$=\"zoho-crm\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(13) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/guidewire\">",
+                      "target": [
+                        "a[href$=\"guidewire\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(14) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/vertafore\">",
+                      "target": [
+                        "a[href$=\"vertafore\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(15) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/applied\">",
+                      "target": [
+                        "a[href$=\"applied\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(16) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/duck-creek\">",
+                      "target": [
+                        "a[href$=\"duck-creek\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(17) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/easylynx\">",
+                      "target": [
+                        "a[href$=\"easylynx\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(18) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/clearsurance\">",
+                      "target": [
+                        "a[href$=\"clearsurance\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(19) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/zywave\">",
+                      "target": [
+                        "a[href$=\"zywave\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(20) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            },
+            {
+              "any": [
+                {
+                  "id": "no-focusable-content",
+                  "data": null,
+                  "relatedNodes": [
+                    {
+                      "html": "<a target=\"_blank\" rel=\"noreferrer\" class=\"flex items-center justify-center w-full h-full null\" href=\"/integrations/equisoft\">",
+                      "target": [
+                        "a[href$=\"equisoft\"]"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has focusable descendants"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button class=\"z-0 group relative b...\" type=\"button\">",
+              "target": [
+                ".w-screen.z-\\[1\\].relative:nth-child(2) > .max-w-full.overflow-x-auto.py-2 > .w-max.scrollbar-hide.gap-8 > div:nth-child(21) > .z-0.box-border.appearance-none"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has focusable descendants"
+            }
+          ]
+        }
+      ],
+      "totalIssues": 13,
+      "criticalIssues": 2,
+      "seriousIssues": 3,
+      "moderateIssues": 7,
+      "minorIssues": 1
+    }
+  ],
+  "totalScans": 2,
+  "totalIssues": 20,
+  "aggregatedStats": {
+    "criticalIssues": 2,
+    "seriousIssues": 7,
+    "moderateIssues": 9,
+    "minorIssues": 2,
+    "uniqueRules": 17,
+    "totalAffectedElements": 117
+  },
+  "timestamp": "2025-12-22T11:48:05.711Z"
+}
